@@ -20,6 +20,13 @@ This folder has one notebook per scenario:
 * `02_real_time_agent_assist.ipynb` builds the Scenario 2 evaluation for the advisor's assist copilot.
 * `03_escalation_and_handoff.ipynb` builds the Scenario 3 evaluation for escalation and the handoff record.
 
+Proposed scenarios (design READMEs only, notebooks not built yet; feedback welcome):
+
+* **Proposed:** [Scenario 4: Loan origination, credit decision explainability and adverse action](04_loan_origination/README.md)
+* **Proposed:** [Scenario 5: AML alert triage and SAR narrative drafting](05_aml_alert_triage/README.md)
+* **Proposed:** [Scenario 6: KYC/CDD onboarding, screening and refresh, scored as a workflow](06_kyc_cdd_workflow/README.md)
+* **Proposed:** [Scenario 7: Insurance claims intake and document processing](07_insurance_claims_intake/README.md)
+
 The golden sets (the labelled test cases) in the notebooks are small, with 6 to 15 cases per check. They show the method. Production sets must be larger before you can assert a rate target such as 0.95 or 0.98.
 
 ### Environment
